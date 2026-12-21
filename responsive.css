@@ -1,0 +1,273 @@
+/* ================= RESPONSIVE ================= */
+
+/* Tablet & small desktop */
+@media (max-width: 1150px) {
+  .nav-menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .top-bar {
+    font-size: var(--font-sm);
+    gap: var(--margin-lg);
+    padding: var(--padding-sm) var(--padding-md);
+  }
+}
+
+/* Small tablets / large phones */
+@media (max-width: 700px) {
+  .search {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 var(--padding-lg);
+  }
+
+  .logo img {
+    height: clamp(24px, 5vw, 30px);
+  }
+
+  .nav-icons {
+    gap: var(--margin-md);
+  }
+
+  .nav-icons a {
+    font-size: var(--font-md);
+  }
+}
+
+/* Mobile */
+@media (max-width: 450px) {
+  .nav-icons a[title="Search"] {
+    display: none;
+  }
+
+  .mobile-search {
+    display: block;
+  }
+
+  .nav-menu li a {
+    font-size: var(--font-sm);
+  }
+
+  .logo img {
+    height: clamp(22px, 7vw, 28px);
+  }
+
+  .hamburger span {
+    width: 24px;
+    height: 3px;
+  }
+}
+
+/* Revert mobile search for larger screens */
+@media (min-width: 451px) {
+  .mobile-search {
+    display: none;
+  }
+
+  .nav-icons a[title="Search"] {
+    display: inline-block;
+  }
+}
+
+/* 📱 MOBILE OPTIMIZATION */
+@media (max-width: 400px) {
+  .logo {
+    margin-right: 0;
+  }
+}
+
+/* Hero section responsive */
+@media (max-width: 768px) {
+  .hero {
+    height: 80vh;
+  }
+
+  .overlay h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+.banner-tex h2{
+  font-size: 16px;
+}
+.banner-tex button{
+  font-size: 15px;
+}
+}
+
+@media (max-width: 628px) {
+  .banner {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Responsive */
+
+/* Medium screens (tablet) */
+@media (max-width: 1424px) {
+    .product-image {
+    width: 220px;
+    height: 240px;
+  }
+}
+@media (max-width: 1024px) {
+  .bottom-tiles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .product-image {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 640px) {
+  .bottom-tiles {
+    grid-template-columns:2fr;
+    gap: 15px;
+    margin: 20px 10px;
+  }
+
+    .product-image {
+    width: 280px;
+    height: 280px;
+  }
+
+  .tile button {
+    font-size: 14px;
+    margin: 6px 12px;
+  }
+}
+@media (max-width: 640px) {}
+
+
+/* Optional: hover zoom effect on desktop */
+@media (hover: hover) and (pointer: fine) {
+  .slide:hover {
+    transform: scale(1.05);
+  }
+}
+
+/* MOBILE HERO ADJUSTMENTS */
+@media (max-width: 1024px) {
+  .hero {
+    height: clamp(250px, 60vh, 600px);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: clamp(200px, 50vh, 500px);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: clamp(150px, 40vh, 400px);
+  }
+}
+
+/* logos  */
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .logo-row {
+    gap: 25px;
+  }
+  .logo-item {
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo-row {
+    gap: 20px;
+     flex-wrap: wrap;
+  }
+  .logo-item {
+    max-width: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-row {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  .logo-item {
+    max-width: 80px;
+  }
+  .view-all-btn {
+    width: 100%;
+  }
+}
+
+
+
+/* Desktop / large tablet */
+@media (max-width: 1024px) {
+  .swipe-image { flex: 0 0 300px; }
+  .swipe-image img { height: 200px; }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .swipe-image { flex: 0 0 250px; }
+  .swipe-image img { height: 150px; }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .swiper-image { 
+    padding: 0 0; 
+    justify-content: center; 
+  }
+  .swipe-image { 
+    flex: 0 0 90%;   
+    scroll-snap-align: center; 
+  }
+  .swipe-image img { height: 200px; }
+}
+
+/* test section  */
+
+/* ===== TABLET ===== */
+@media (max-width: 900px) {
+  .test-item {
+    flex: 0 0 50%;
+    min-width: 50%;
+    padding: 22px 18px;
+  }
+}
+
+/* ===== MOBILE → 1 ITEM ===== */
+@media (max-width: 700px) {
+  .test {
+    padding: 24px 0;
+  }
+
+  .test-item {
+    flex: 0 0 100%;
+    min-width: 100%;
+    padding: 20px 16px;
+    border-radius: 8px;
+  }
+
+  .test-item h2 {
+    font-size: 16px;
+  }
+
+  .test-item span {
+    font-size: 13px;
+  }
+}

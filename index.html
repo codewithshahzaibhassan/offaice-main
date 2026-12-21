@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Office.co.uk</title>
+  <link rel="shortcut icon" href="/image/office-logo.svg" type="image/x-icon">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+    integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <!-- Main Navbar -->
+  <header>
+    <nav class="navbar">
+      <ul class="nav-menu">
+        <li><a href="#">SALE</a></li>
+        <li><a href="#">NEW IN</a></li>
+        <li><a href="#">WOMEN</a></li>
+        <li><a href="#">MEN</a></li>
+        <li><a href="#">TRAINERS</a></li>
+        <li><a href="#">KIDS</a></li>
+        <li><a href="#">ACCESSORIES</a></li>
+        <li><a href="#">BRANDS</a></li>
+      </ul>
+      <div class="logo">
+        <img src="/image/office-logo.svg" alt="">
+      </div>
+      <div class="nav-icons">
+        <span class="search"><i class="ri-search-line"></i> <input type="search" name="" id="input"
+            placeholder=" Search  for  products ..."></span>
+        <span><i class="ri-user-line"></i></span>
+        <span><i class="ri-bookmark-line"></i></span>
+        <span><i class="ri-shopping-bag-line"></i></span>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Top promotional bar -->
+  <div class="top-bar">
+    <a href="#">10% Student Discount</a>
+    <a href="#">Free Delivery over £80*</a>
+    <a href="#">Shop with Klarna</a>
+    <a href="#">Find Your local store</a>
+  </div>
+
+  <!-- Mobile Sidebar -->
+  <div class="mobile-menu" id="mobileMenu">
+    <span class="close-btn" id="closeMenu">&times;</span>
+
+    <div class="mobile-search">
+      <input type="text" id="mobileSearchInput" placeholder="Search for products and brands..." />
+      <div class="search-dropdown" id="searchDropdown"></div>
+    </div>
+    <img src="" alt="">
+
+    <ul>
+      <li><a href="#">SALE </a> <i class="fa-solid fa-angle-right"></i> </li>
+      <li><a href="#">NEW IN</a> <i class="fa-solid fa-angle-right"></i></li>
+      <li><a href="#">WOMEN</a> <i class="fa-solid fa-angle-right"></i></li>
+      <li><a href="#">MEN</a> <i class="fa-solid fa-angle-right"></i></li>
+      <li><a href="#">TRAINERS</a> <i class="fa-solid fa-angle-right"></i></li>
+      <li><a href="#">KIDS</a> <i class="fa-solid fa-angle-right"></i></li>
+      <li><a href="#">ACCESSORIES</a> <i class="fa-solid fa-angle-right"></i></li>
+      <li><a href="#">BRANDS</a> <i class="fa-solid fa-angle-right"></i></li>
+      <li><a href="#">Account</a><i class="fa-solid fa-angle-right"></i></li>
+      <li><a href="#">Find a Store</a><i class="fa-solid fa-angle-right"></i></li>
+    </ul>
+  </div>
+
+  <!-- start hero  -->
+  <section class="hero">
+
+    <div class="slider" id="slider">
+      <!-- clone last -->
+      <div class="slide s3"></div>
+
+      <!-- real slides -->
+      <div class="slide s1"></div>
+      <div class="slide s2"></div>
+      <div class="slide s3"></div>
+
+      <!-- clone first -->
+      <div class="slide s1"></div>
+    </div>
+
+    <div class="overlay">
+      <h1>Infinite Swipe Slider</h1>
+    </div>
+
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+
+  <!-- start offiicial show line  -->
+
+  <div class="container">
+    <h2>PERSONALISED FOR YOU</h2>
+
+    <div class="arrow prev disabled" id="prev"><i class="ri-arrow-left-wide-fill"></i></div>
+    <div class="carousel-wrapper" id="carousel">
+
+      <div class="carousel-track" id="track">
+        <!-- Product Cards -->
+        <div class="product-card">
+          <div class="product-image"><img src="/image/product-images/p-1.jpg" alt=""></div>
+          <div class="product-info">
+            <div class="brand">UGG</div>
+            <div class="name">UGG Protector</div>
+            <div class="name">Natural</div>
+            <div class="price">£15.00</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="/image/product-images/p-2.jpg" alt=""></div>
+          <div class="product-info">
+            <div class="brand">adidas</div>
+            <div class="name">Handball Spezial Trainers</div>
+            <div class="name">Maroon Cream White Gold Metallic</div>
+            <div class="price">£89.99</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="/image/product-images/p-3.jpg" alt=""></div>
+          <div class="product-info">
+            <div class="brand">adidas</div>
+            <div class="name">Gazelle Trainers</div>
+            <div class="name">Clear Pink Noble Maroon Cream White
+            </div>
+            <div class="price">£89.99</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="/image/product-images/p-4.jpg" alt=""></div>
+          <div class="product-info">
+            <div class="brand">UGG</div>
+            <div class="name">Tazz II Slippers</div>
+            <div class="name">Putty</div>
+            <div class="price">£125.00</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="/image/product-images/p-5.jpg" alt=""></div>
+          <div class="product-info">
+            <div class="brand">UGG</div>
+            <div class="name">
+              Classic Ultra Mini Boots</div>
+            <div class="name">Caribou
+            </div>
+            <div class="price">£145.00</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="/image/product-images/p-6.jpg" alt=""></div>
+          <div class="product-info">
+            <div class="brand">UGG</div>
+            <div class="name">Scuffette II Slippers</div>
+            <div class="name">Sand</div>
+            <div class="price">£95.00</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="/image/product-images/p-7.jpg" alt=""></div>
+          <div class="product-info">
+            <div class="brand">New Balance</div>
+            <div class="name">530 Trainers</div>
+            <div class="name">Sea Salt off White Grey</div>
+            <div class="price">£110.00</div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="/image/product-images/p-8.jpg" alt=""></div>
+          <div class="product-info">
+            <div class="brand">New Balance</div>
+            <div class="name">530 Trainers</div>
+            <div class="name">White Blue</div>
+            <div class="price">£100.00</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="line-indicator">
+      <span class="line"></span>
+    </div>
+    
+    <div class="arrow next" id="next"><i class="ri-arrow-right-wide-fill"></i></div>
+  </div>
+
+  <!-- start image section  -->
+
+  <div class="promo-container">
+
+    <!-- Top: 3 big banners -->
+    <div class="top-banners">
+      <div class="banner">
+       
+      <div class="banner-tile">
+        <div class="banner-image">
+         <img src="https://cdn.media.amplience.net/i/office/26_WK30_HP2_Office_asics?fmt=auto&qlt=default" alt="Bag & Outfit">
+     </div>
+     <div class="banner-tex">
+      <h2>Most Wanted:ASICS</h2>
+      <button>Shop ASICS</button>
+     </div>
+      </div>
+
+      <div class="banner-tile">
+      <div class="banner-image">
+         <img src="https://cdn.media.amplience.net/i/office/26_WK30_HP3_Office_Boots?fmt=auto&qlt=default" alt="Bag & Outfit">
+     </div>
+     <div class="banner-tex">
+      <h2>Thanks us Later!</h2>
+      <button>
+        Shop Boots
+      </button>
+     </div>
+      </div>
+       <div class="banner-tile">
+     <div class="banner-image">
+         <img src="https://cdn.media.amplience.net/i/office/26_WK30_HP4_Office_Nike_1?fmt=auto&qlt=default" alt="Bag & Outfit">
+     </div>
+     <div class="banner-tex">
+      <h2>P-6000 Heaven</h2>
+      <button>Shop Nike</button>
+     </div>
+      </div>
+    </div>
+      </div>
+  </div>
+
+  <!-- Bottom: 4 promotional tiles -->
+  <div class="bottom-tiles">
+    <div class="tile">
+      <img src="/image/gallery-images/1.webp" alt="ASICS">
+      <button>Shop Salomon</button>
+    </div>
+
+    <div class="tile">
+      <img src="/image/gallery-images/g5.webp" alt="Boots">
+      <button>Shop HOKA</button>
+    </div>
+
+    <div class="tile">
+      <img src="/image/gallery-images/g6.webp" alt="Nike">
+      <button>Shop Valentine`s Day</button>
+    </div>
+
+    <div class="tile">
+      <img src="/image/gallery-images/g7.webp" alt="Converse / Love">
+      <button>Shop Kids</button>
+    </div>
+  </div>
+  </div>
+
+  <!-- start logo section  -->
+   <div class="logo-section">
+  <div class="logo-row">
+    <div class="logo-item">
+      <img src="/image/compeny-logos/adidias_webbadge.webp" alt="Brand 1">
+    </div>
+    <div class="logo-item">
+      <img src="/image/compeny-logos/office-webbadge.webp" alt="Brand 2">
+    </div>
+    <div class="logo-item">
+      <img src="/image/compeny-logos/Ugg-logo-Office-UK.webp" alt="Brand 3">
+    </div>
+    <div class="logo-item">
+      <img src="/image/compeny-logos/birkenstock-logo.webp" alt="Brand 4">
+    </div>
+    <div class="logo-item">
+      <img src="/image/compeny-logos/OnRunning-logo-Office-UK.webp" alt="Brand 5">
+    </div>
+    <div class="logo-item">
+      <img src="/image/compeny-logos/nike.webp" alt="Brand 6">
+    </div>
+  </div>
+  <button class="view-all-btn">View All</button>
+</div>
+
+<!-- start out of office section  -->
+<section class="out-office">
+  <div class="heading">
+    <h1>OUT OF OFFICE</h1>
+  </div>
+  <div class="swiper-image">
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/26_WK28_2026FORECAST_Blog_Banner_Desktop_1644x908?fmt=auto&qlt=default" alt="">
+      <a href="#">2026 Trend Forecast</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/WK23_NIKESHOXZ_Blog_Banner_Desktop_1644x908?fmt=auto&qlt=default" alt="">
+            <a href="#">Nike Shox Z:Babes with Blades</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/251017_TOMS_CAMPAIGN_BLOG_BANNER_1644x908?fmt=auto&qlt=default" alt="">
+            <a href="#">How We`re styling TOMS!</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/ASICS_blogbanner?fmt=auto&qlt=default" alt="">
+            <a href="#">Introducing New Balance 204L</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/NB204L_blogbanner_landscape?fmt=auto&qlt=default" alt="">
+            <a href="#">Introducing Office Hours with Converse</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/25_WK11_CONVERSE_OFFICE_HOUSRS_Blog_Banner_Desktop_1644x908?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/BIRKENSTOCKSS25_blogbanner_landscape?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/25_WK22_Gifting_Blog_Banner_Desktop_1644x908?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/TOMS_SS25_BlogBanner?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/DMS_SS25_blogbanner?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/wk42_fashion_May_forecast_blog_banner_1644x908?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/1644x908_WK41_ON_blogbanner_2?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/adidas-OFFICE-x-MISO_Pony-Hair-Samba_Blog_1024x565%20(1)" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/WK36_CONVERSE_LFW_BLOG_BANNER_1644x908_1?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/adidasTokyo_blogbanner_1644x908?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/wk34_fashion_february_forecast_blog_banner_1644x908-2?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/DMS_ElphieBuzz_Blog-Banner_2_1?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/charliconverse_blogbanner?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/adidas_Office_Festive_Campaign_Organic_Stills_Blog_1024x565?fmt=auto&qlt=default" alt="">
+            <a href="#">2026 Trend</a>
+    </div>
+    <div class="swipe-image">
+      <img src="https://cdn.media.amplience.net/i/office/PUMASpeedcat_BlogBanner_1644x908?fmt=auto&qlt=default" alt="">
+      <a href="">fff</a>
+    </div>
+  </div>
+</section>
+
+<div class="test">
+  <div class="test-contant">
+    <div class="test-item">
+      <h2>10% Discount for Blue Light Card Holders</h2>
+      <span>
+        Get 10% off orders & Free UK Standard delivery on full price orders over £80. * Exclusions apply, see T&C's. <a href="">Read More.</a></span>
+    </div>
+    <div class="test-item">
+      <h2>Free UK Standard Delivery</h2>
+      <span>
+        On full price orders when you spend over £80. *Exclusions Apply
+            <a href="">Read More.</a></span>
+    </div>
+    <div class="test-item">
+      <h2>10% Student Discount*</h2>
+      <span>
+        
+        Students get 10% off with UNiDAYS and Student Beans & Free UK Standard delivery on full price orders over £80. *Exclusions apply, see T&C's. <a href="">Read More.</a></span>
+    </div>
+  </div>
+</div>
+
+<div class="feature">
+  <h1>Tag us at @officeshoes to be featured</h1>
+  <button>Upload your Looks</button>
+</div>
+
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="newsletter-wrap">
+    <div class="newsletter-left">
+      <h2>New here?</h2>
+      <p>
+        Sign up for all the news on exclusives, sale previews & styling advice. What’s not to love?
+      </p>
+    </div>
+
+    <div class="newsletter-right">
+      <h4>What emails would you like to receive?</h4>
+
+      <div class="checkboxes">
+        <label><input type="checkbox"> Women</label>
+        <label><input type="checkbox"> Men</label>
+        <label><input type="checkbox"> Kids</label>
+        <label><input type="checkbox" checked> All</label>
+      </div>
+
+      <div class="email-box">
+        <input type="email" placeholder="Email">
+        <button>Submit</button>
+      </div>
+
+      <a href="#" class="policy">View our Privacy Policy</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <h5>HELP & INFO</h5>
+      <ul>
+        <li>FAQ</li>
+        <li>Delivery</li>
+        <li>Returns</li>
+        <li>Contact Us</li>
+        <li>Find a Store</li>
+        <li>Student Discount</li>
+        <li>Gift Cards</li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>ABOUT OFFICE</h5>
+      <ul>
+        <li>About Us</li>
+        <li>Join Us!</li>
+        <li>Blog</li>
+        <li>Gender Pay Gap Report</li>
+        <li>Modern Slavery Act Statement</li>
+        <li>The OFFICE Conscience</li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>SHOP WITH US</h5>
+      <ul>
+        <li>OFFSPRING</li>
+        <li>OFFCUTS Outlet</li>
+        <li>App</li>
+      </ul>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="footer-right">
+      <!-- Currency Selector with Flags -->
+      <div class="currency">
+        <span>CURRENCY:</span>
+        <select>
+          <option value="GBP">🇬🇧 GBP</option>
+          <option value="USD">🇺🇸 USD</option>
+          <option value="EUR">🇪🇺 EUR</option>
+          <option value="AUD">🇦🇺 AUD</option>
+          <option value="CAD">🇨🇦 CAD</option>
+        </select>
+      </div>
+
+      <!-- Socials -->
+      <div class="socials">
+        <span>Follow us</span>
+        <div class="icons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="Facebook">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Pinterest_logo.svg/1024px-Pinterest_logo.svg.png" alt="Pinterest">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1024px-Instagram_logo_2016.svg.png" alt="Instagram">
+          <img src="https://upload.wikimedia.org/wikipedia/fr/c/c8/Twitter_Bird.svg" alt="Twitter">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Payments -->
+  <div class="payments">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Apple_Pay_logo.svg" alt="Apple Pay">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Visa_2021.svg" alt="VISA">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Amex_logo.svg" alt="AMEX">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="Mastercard">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Discover_Card_logo.svg" alt="Discover">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Klarna_logo.svg" alt="Klarna">
+  </div>
+
+  <!-- Back to Top -->
+  <button class="to-top">↑</button>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
